@@ -1,0 +1,252 @@
+COMPANY: Apple Inc.
+TICKER: AAPL
+FORM TYPE: 10-K
+PERIOD: Fiscal Year 2024 (ended September 28, 2024)
+FILING DATE: November 1, 2024
+CIK: 0000320193
+
+================================================================================
+PART I
+================================================================================
+
+ITEM 1. BUSINESS
+
+Apple Inc. designs, manufactures and markets smartphones, personal computers,
+tablets, wearables and accessories, and sells a variety of related services.
+
+The Company's fiscal year is the 52- or 53-week period that ends on the last
+Saturday of September.
+
+Products: iPhone, Mac, iPad, Apple Watch, AirPods, Apple TV, HomePod
+Services: App Store, Apple Music, iCloud, Apple TV+, Apple Pay, Apple Arcade,
+          AppleCare, Licensing, Advertising
+
+Geographic Segments: Americas, Europe, Greater China, Japan, Rest of Asia Pacific
+
+The Company's business strategy leverages its unique ability to design and
+develop its own operating systems, hardware, application software and services
+to provide its customers products and solutions with innovative design.
+
+ITEM 1A. RISK FACTORS
+
+Key risks include:
+
+1. CHINA REVENUE RISK: Revenue from Greater China was $66.95 billion in FY2024,
+   down from $72.56 billion in FY2023 (-7.7%). Geopolitical tensions between
+   the US and China, Chinese government restrictions on Apple devices for
+   government employees, and growing competition from Huawei (which re-entered
+   the premium smartphone market with the Mate 60 Pro using SMIC chips) pose
+   material risks to this revenue stream.
+
+2. REGULATORY AND ANTITRUST RISK: The EU Digital Markets Act (DMA) requires
+   Apple to allow alternative app stores and browser engines on iOS in Europe.
+   The DOJ filed an antitrust lawsuit against Apple in March 2024 regarding
+   App Store practices. These regulatory actions could significantly reduce
+   Services revenue, particularly App Store commissions (estimated ~$25B/year).
+
+3. SERVICES CONCENTRATION: While Services revenue is growing and highly
+   profitable, a significant portion comes from Google's annual payment
+   (~$20 billion estimated) to be the default search engine on Safari and iOS.
+   If this arrangement is terminated (possible due to DOJ antitrust actions
+   against Google), Services revenue and margins could be materially impacted.
+
+4. HARDWARE SATURATION: iPhone revenue was essentially flat in FY2024
+   ($201.18B vs $200.58B, +0.3%). Smartphone market penetration in key
+   geographies is near saturation. Without a step-change product catalyst,
+   hardware growth may remain muted.
+
+5. AI COMPETITIVE RISK: The launch of Apple Intelligence (AI features) was
+   delayed and limited in initial capabilities compared to Google's Gemini and
+   Microsoft's Copilot. If Apple cannot differentiate through AI, it risks
+   ceding competitive ground in the premium smartphone market.
+
+================================================================================
+PART II
+================================================================================
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+OVERVIEW
+
+Fiscal 2024 represented another year of strong financial performance for Apple.
+Total net sales increased 2% to $391.04 billion. Despite a modest revenue growth
+rate at this scale, the Company achieved record profitability, with gross margin
+expanding to 46.2% from 44.1% in fiscal 2023.
+
+CEO Tim Cook stated: "Apple Intelligence is the beginning of an exciting new
+chapter in Apple's history. We are uniquely positioned to deliver AI that is
+personal, powerful, and built with privacy at its core. We believe Apple
+Intelligence will drive a significant iPhone upgrade cycle."
+
+CFO Luca Maestri noted: "Our Services business reached a new all-time record
+of $96.2 billion in revenue, growing at 13% year-over-year. We now have over
+1 billion paid subscriptions across our services portfolio."
+
+REVENUE BY SEGMENT:
+
+iPhone:
+  FY2024: $201,183 million (51.5% of total revenue)
+  FY2023: $200,583 million
+  Change: +$600 million (+0.3%) — essentially flat
+
+Mac:
+  FY2024: $29,984 million
+  FY2023: $29,357 million
+  Change: +$627 million (+2.1%)
+
+iPad:
+  FY2024: $26,694 million
+  FY2023: $28,300 million
+  Change: -$1,606 million (-5.7%) — declining category
+
+Wearables, Home and Accessories:
+  FY2024: $37,005 million
+  FY2023: $39,845 million
+  Change: -$2,840 million (-7.1%) — declining (Apple Watch + AirPods saturation)
+
+Services:
+  FY2024: $96,169 million (24.6% of total revenue)
+  FY2023: $85,200 million
+  Change: +$10,969 million (+12.9%) — primary growth engine
+
+TOTAL NET SALES:
+  FY2024: $391,035 million
+  FY2023: $383,285 million
+  Change: +$7,750 million (+2.0%)
+
+GEOGRAPHIC REVENUE:
+  Americas:        FY2024 $167.0B   FY2023 $162.6B   (+2.7%)
+  Europe:          FY2024  $94.3B   FY2023  $94.3B   (+0.1%)
+  Greater China:   FY2024  $67.0B   FY2023  $72.6B   (-7.7%) ← DECLINING
+  Japan:           FY2024  $25.0B   FY2023  $24.3B   (+2.9%)
+  Rest of Asia:    FY2024  $38.0B   FY2023  $29.6B   (+28.4%)
+
+GROSS PROFIT AND GROSS MARGIN
+
+Products gross margin:
+  FY2024: 37.0% vs FY2023: 36.5% (+0.5 pp) — modest improvement
+
+Services gross margin:
+  FY2024: 74.0% vs FY2023: 70.8% (+3.2 pp) — significant expansion
+
+Total gross margin:
+  FY2024: 46.2% vs FY2023: 44.1% (+2.1 pp) — driven by Services mix shift
+
+Management commentary on margins: "The continued shift toward higher-margin
+Services revenue is a structural tailwind for gross margins. We expect Services
+gross margins to expand further as we scale with minimal incremental cost."
+
+OPERATING EXPENSES
+
+Research and development: $31,370 million (FY2024) vs $29,915 million (FY2023) +4.9%
+SG&A: $26,097 million (FY2024) vs $24,932 million (FY2023) +4.7%
+Total operating expenses: $57,467 million (FY2024) vs $54,847 million (FY2023)
+
+Note: R&D spending has increased for 10 consecutive years, reflecting investment
+in silicon (Apple Silicon M-series), AI/ML, and augmented reality.
+
+OPERATING INCOME
+  FY2024: $123,216 million (31.5% operating margin)
+  FY2023: $114,301 million (29.8% operating margin)
+
+NET INCOME
+  FY2024: $93,736 million ($6.43 per diluted share)
+  FY2023: $96,995 million ($6.16 per diluted share)
+
+Note: Net income slightly declined despite higher operating income due to
+lower other income in FY2024 vs FY2023.
+
+CAPITAL RETURNS — SIGNIFICANT
+
+The Company returned $110 billion to shareholders in FY2024:
+- Share repurchases: $94.9 billion (reducing share count by ~3.4%)
+- Dividends: $15.2 billion (dividend per share: $1.00)
+
+Apple has now returned over $750 billion to shareholders since FY2012.
+The Board authorized an additional $110 billion buyback program in May 2024.
+
+BALANCE SHEET (as of September 28, 2024)
+
+Cash and marketable securities: $153.3 billion
+Long-term debt: $96.3 billion
+Net cash position: $57.0 billion (declining as capital returns exceed free cash flow)
+
+Management note: "We target a net cash neutral position over time."
+
+CASH FLOW
+
+Operating cash flow: $118,254 million
+Capital expenditures: $(9,447) million
+Free cash flow: $108,807 million
+
+Note: FCF conversion rate = 116% of net income — exceptional capital efficiency
+
+FORWARD GUIDANCE (Q1 FY2025)
+
+Revenue: "Low to mid single digit percentage growth year-over-year"
+(implies ~$118-121B vs $119.6B in Q1 FY2024)
+
+Gross margin: 46.5% - 47.5% (continued expansion)
+
+Services: "Continue to expect double-digit year-over-year revenue growth"
+
+Management on Apple Intelligence: "We expect Apple Intelligence to be a
+meaningful contributor to iPhone upgrade activity. The features are rolling out
+gradually — more capabilities through calendar year 2025."
+
+ITEM 8. FINANCIAL STATEMENTS
+
+CONSOLIDATED STATEMENTS OF OPERATIONS (USD millions):
+
+                                    FY2024          FY2023          FY2022
+Net sales:
+  Products                        $294,866        $298,085        $316,199
+  Services                         $96,169         $85,200         $78,129
+  Total net sales                 $391,035        $383,285        $394,328
+
+Cost of sales:
+  Products                        $185,999        $189,282        $201,471
+  Services                         $24,960         $24,855         $22,075
+  Total cost of sales             $210,959        $214,137        $223,546
+
+Gross profit                      $180,076        $169,148        $170,782
+Gross margin                         46.2%           44.1%           43.3%
+
+Operating expenses:
+  R&D                              $31,370         $29,915         $26,251
+  SG&A                             $26,097         $24,932         $25,094
+  Total operating expenses         $57,467         $54,847         $51,345
+
+Operating income                  $122,609        $114,301        $119,437
+Operating margin                     31.4%           29.8%           30.3%
+
+Other income / (expense)            $1,071          $1,117             $160
+Income before taxes               $123,680        $115,418        $119,597
+Provision for income taxes         $29,749         $18,423         $19,300 (FY2022 elevated)
+Net income                         $93,736         $96,995        $100,554 (FY2022 had gains)
+EPS (diluted)                        $6.43           $6.16           $6.15
+
+BALANCE SHEET KEY METRICS:
+Total assets: $364.9 billion
+Cash + short-term investments: $65.2 billion
+Marketable securities (long-term): $91.0 billion
+Total cash & investments: $153.3 billion (down from $162.1B in FY2023)
+
+Total debt: $101.3 billion (ST $9.9B + LT $91.3B + commercial paper $6.0B)
+Net cash: ~$57.0 billion
+
+================================================================================
+NOTABLE: SERVICES ECONOMICS
+================================================================================
+
+Services gross margin of 74.0% in FY2024 vs Products at 37.0%.
+Services as % of revenue has grown from 17.8% (FY2020) to 24.6% (FY2024).
+
+If Services mix continues to shift to ~30% of revenue (likely by FY2027),
+blended gross margins could approach 50%+ — a structural re-rating catalyst.
+
+RISK: Estimated ~$15-20B annual payment from Google for default search status
+represents approximately 15-20% of Services revenue and likely 25-30% of
+Services operating profit. This arrangement faces DOJ antitrust risk.
+
+================================================================================

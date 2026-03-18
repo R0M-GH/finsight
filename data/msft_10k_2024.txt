@@ -1,0 +1,199 @@
+COMPANY: Microsoft Corporation
+TICKER: MSFT
+FORM TYPE: 10-K
+PERIOD: Fiscal Year 2024 (ended June 30, 2024)
+FILING DATE: July 30, 2024
+CIK: 0000789019
+
+================================================================================
+PART I
+================================================================================
+
+ITEM 1. BUSINESS
+
+Microsoft Corporation develops and supports software, services, devices, and
+solutions. The Company operates in three segments:
+
+1. Productivity and Business Processes: Office, Microsoft 365, LinkedIn, Dynamics
+2. Intelligent Cloud: Azure, SQL Server, Windows Server, GitHub, Nuance
+3. More Personal Computing: Windows OEM, Xbox, Surface, Bing, advertising
+
+Microsoft is repositioning itself as the "AI-first" enterprise technology company,
+with Azure as the backbone of enterprise AI workloads and Copilot embedded across
+all products.
+
+ITEM 1A. RISK FACTORS
+
+1. OPENAI PARTNERSHIP RISK: Microsoft has invested approximately $13 billion in
+   OpenAI and has exclusive cloud provider rights for OpenAI models. However,
+   this arrangement creates dependency on a single external AI partner. OpenAI
+   operates independently, and Microsoft has limited control over OpenAI's
+   direction, safety decisions, or competitive positioning. OpenAI's recent
+   move toward a capped-profit structure and conversations about raising capital
+   from non-Microsoft investors introduces uncertainty.
+
+2. AZURE AI MONETIZATION TIMELINE: While Azure revenue grew 29% YoY, AI
+   services represent a meaningful but still minority share of total Azure
+   revenue. The pace of enterprise AI adoption and actual AI cloud spend vs.
+   traditional cloud migration spend requires ongoing assessment.
+
+3. ACTIVISION INTEGRATION: The $68.7 billion acquisition of Activision Blizzard
+   (closed October 2023) is the largest in gaming history. Integration risks
+   include cultural alignment, talent retention, and regulatory scrutiny.
+   Gaming revenue contribution must justify the substantial acquisition price.
+   FY2024 was the first full year impact; integration costs were significant.
+
+4. COPILOT MONETIZATION: Microsoft 365 Copilot is priced at $30/user/month
+   above base M365 licenses. Enterprise adoption has been slower than some
+   analysts expected, as organizations navigate workflow changes, data privacy
+   concerns, and demonstrating ROI to employees.
+
+5. REGULATORY RISK: EU, UK, and US regulators are scrutinizing Microsoft's
+   AI partnerships, cloud market position, and Teams/Office bundling. The
+   EU forced Microsoft to unbundle Teams from Office globally.
+
+================================================================================
+PART II
+================================================================================
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+OVERVIEW
+
+Fiscal year 2024 was a strong year for Microsoft. Revenue grew 16% to $245,122
+million, marking acceleration from FY2023 (+7%). The growth was led by Azure
+(+29% constant currency), which benefited from AI workload migration.
+
+CEO Satya Nadella: "We are living through a major platform shift, where AI is
+transforming how businesses operate. Azure OpenAI Service has become the
+preferred platform for enterprise AI. Every Fortune 500 company is running AI
+workloads on Azure."
+
+CFO Amy Hood: "Our Intelligent Cloud segment crossed $100 billion in revenue
+for the first time. We are well on track to see sustained double-digit growth
+across all three segments."
+
+REVENUE BY SEGMENT
+
+Intelligent Cloud:
+  FY2024: $105,357 million (+20% YoY)
+  FY2023: $87,907 million
+  Azure and other cloud services growth: 29% (31% in constant currency)
+
+Productivity and Business Processes:
+  FY2024: $77,698 million (+12% YoY)
+  FY2023: $69,274 million
+  Office 365 Commercial revenue growth: 13%
+  LinkedIn revenue growth: 9%
+  Dynamics revenue growth: 19%
+
+More Personal Computing:
+  FY2024: $59,655 million (+17% YoY) — boosted by Activision
+  FY2023: $54,734 million
+  Xbox content and services: +61% YoY (Activision contribution)
+  Search and news advertising revenue: +12%
+  Windows OEM: +11% (PC market recovery)
+
+TOTAL REVENUE:
+  FY2024: $245,122 million
+  FY2023: $211,915 million
+  Change: +$33,207 million (+15.7%)
+
+GROSS MARGIN
+
+Gross profit: $174,507 million (FY2024) vs $146,052 million (FY2023)
+Gross margin: 71.2% (FY2024) vs 68.9% (FY2023) — +2.3 pp expansion
+(Better than Apple but lower than NVDA; reflects cloud infrastructure costs)
+
+Cloud gross margins: Improving as Azure reaches scale, though AI workloads
+(GPU-heavy) are structurally lower margin than traditional compute.
+
+OPERATING INCOME
+  FY2024: $109,433 million (44.6% operating margin)
+  FY2023: $88,523 million (41.8% operating margin)
+  Change: +$20,910 million (+23.6%)
+
+NET INCOME
+  FY2024: $88,136 million ($11.80 per diluted share)
+  FY2023: $72,361 million ($9.72 per diluted share)
+  Change: +21.8%
+
+RESEARCH & DEVELOPMENT
+  FY2024: $29,510 million (12.0% of revenue)
+  FY2023: $27,195 million (12.8% of revenue)
+  Note: R&D growing in absolute terms but leveraging as revenue scales
+
+CAPITAL EXPENDITURES
+  FY2024: $55,719 million (heavy AI data center buildout)
+  FY2023: $28,107 million
+  Note: Capex nearly doubled year-over-year — significant acceleration
+  FY2025 guidance implies continued high capex for AI infrastructure
+
+BALANCE SHEET (as of June 30, 2024)
+Cash and short-term investments: $75,535 million
+Long-term debt: $44,922 million
+Net cash: ~$30 billion
+
+CASH FLOW
+  Operating cash flow: $118,548 million
+  Capital expenditures: $(55,719) million
+  Free cash flow: $62,829 million (down from $87,900M due to capex surge)
+
+CAPITAL RETURNS
+  Share buybacks: $17.6 billion
+  Dividends: $22.3 billion ($3.00/share, growing ~10% per year)
+
+FORWARD GUIDANCE (FY2025)
+  Intelligent Cloud: $28.6-28.9B (Q1 FY2025) — Azure growth expected 28-29%
+  Productivity: $28.7-29.0B (Q1 FY2025)
+  MPC: $13.8-14.2B (Q1 FY2025)
+
+Management on AI: "Copilot is driving measurable productivity improvements.
+We expect Copilot to be a $10B annual revenue run rate by end of FY2025."
+(Note: This has not been independently verified and represents forward guidance)
+
+ITEM 8. FINANCIAL STATEMENTS
+
+CONSOLIDATED INCOME STATEMENT (USD millions):
+
+                                    FY2024          FY2023          FY2022
+Revenue:
+  Intelligent Cloud               $105,357         $87,907         $75,251
+  Productivity & Business Proc.    $77,698         $69,274         $63,364
+  More Personal Computing          $59,655         $54,734         $59,655
+  Total Revenue                   $245,122        $211,915        $198,270
+
+Cost of Revenue                    $70,615         $65,863         $62,650
+Gross Profit                      $174,507        $146,052        $135,620
+Gross Margin                         71.2%           68.9%           68.4%
+
+Operating Expenses:
+  R&D                              $29,510         $27,195         $24,512
+  Sales & Marketing                $24,456         $22,759         $21,825
+  G&A                              $11,108         $15,575          $5,900
+  Total OpEx                       $65,074         $65,529         $52,237
+
+Operating Income                  $109,433         $88,523         $83,383
+Operating Margin                     44.6%           41.8%           42.1%
+
+Net Income                         $88,136         $72,361         $72,738
+EPS (diluted)                       $11.80           $9.72           $9.70
+
+ACTIVISION BLIZZARD IMPACT (FY2024 — first full year post-acquisition)
+  Revenue contribution: ~$7.1 billion
+  Operating income contribution: ~$0.9 billion (low margin in year 1 due to integration costs)
+  Amortization of acquired intangibles: ~$3.3 billion
+  Net acquisition cost headwind to EPS in FY2024: ~($0.50) per share
+
+AZURE GROWTH TRAJECTORY
+  Q4 FY2024: +29% constant currency
+  Q3 FY2024: +31% constant currency
+  Q2 FY2024: +28% constant currency
+  Q1 FY2024: +28% constant currency
+  Management target: "sustain Azure growth above 25% for the next several years"
+
+KEY METRIC: AI contribution to Azure
+  Q4 FY2024: AI services contributed ~8 percentage points of Azure's 29% growth
+  (approximately 27% of Azure growth attributable to AI workloads in Q4)
+
+================================================================================

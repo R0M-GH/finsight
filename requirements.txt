@@ -1,0 +1,25 @@
+# FinSight — Financial Document Analyst Agent
+# NVIDIA GTC 2026 Hackathon
+#
+# Install: pip install -r requirements.txt
+# Python: 3.9+
+
+# Core agent framework (LangGraph for the StateGraph + conditional edges)
+langgraph>=0.2.0
+
+# LLM client — OpenRouter is OpenAI API-compatible
+openai>=1.30.0
+
+# Web UI
+streamlit>=1.35.0
+
+# HTTP requests (SEC EDGAR API)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Type checking / data modeling
+pydantic>=2.0.0

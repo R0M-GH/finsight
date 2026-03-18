@@ -1,0 +1,241 @@
+COMPANY: NVIDIA Corporation
+TICKER: NVDA
+FORM TYPE: 10-K
+PERIOD: Fiscal Year 2024 (ended January 28, 2024)
+FILING DATE: February 21, 2024
+CIK: 0001045810
+
+================================================================================
+PART I
+================================================================================
+
+ITEM 1. BUSINESS
+
+NVIDIA Corporation (NASDAQ: NVDA) pioneered accelerated computing to help solve
+the most challenging computational problems. Since our original focus on PC
+graphics, we have expanded to several other large and important computationally
+intensive fields. We are now a full-stack computing company with data-center-
+scale offerings that are reshaping the world's data centers.
+
+Our full-stack offerings include hardware, software, and services for AI
+infrastructure, autonomous vehicles, robotics, and gaming. We are well-
+positioned in the $1+ trillion transformation of data centers to accelerated
+computing.
+
+Segments: We operate in two segments: Graphics and Compute & Networking.
+
+Data Center Revenue: $47,532 million (FY2024) vs $15,005 million (FY2023)
+Gaming Revenue: $10,448 million (FY2024) vs $9,069 million (FY2023)
+Professional Visualization Revenue: $1,551 million (FY2024) vs $1,544 million (FY2023)
+Automotive Revenue: $1,091 million (FY2024) vs $903 million (FY2023)
+OEM & Other Revenue: $300 million (FY2024) vs $453 million (FY2023)
+
+ITEM 1A. RISK FACTORS
+
+Our business is impacted by the following material risks:
+
+1. CUSTOMER CONCENTRATION: A substantial portion of our Data Center revenue
+   comes from a small number of hyperscale customers (Microsoft, Google,
+   Amazon, Meta, Oracle). The loss of any one large customer, or their decision
+   to develop their own AI chips (e.g., Google TPUs, Amazon Trainium), could
+   significantly impact revenue. In FY2024, our top 10 customers accounted for
+   approximately 57% of total revenue.
+
+2. EXPORT CONTROLS: The U.S. government has imposed export restrictions on
+   advanced AI chips to China and certain other countries. Our A800 and H800
+   chips, developed to comply with prior restrictions, are now also subject to
+   restrictions under rules effective October 2023. Sales to China represented
+   approximately 17% of Data Center revenue in FY2023 before falling sharply.
+   We cannot predict future government actions.
+
+3. SUPPLY CHAIN CONCENTRATION: We are dependent on TSMC (Taiwan Semiconductor
+   Manufacturing Company) to manufacture substantially all of our chips. Any
+   disruption — geopolitical tensions, natural disasters, or capacity constraints
+   — could materially impact our ability to meet demand.
+
+4. DEMAND SUSTAINABILITY: The extraordinary growth in AI training compute demand
+   may not continue at the same pace. Customer spending on AI infrastructure
+   is cyclical and subject to budget cycles. Softening demand from hyperscalers
+   could lead to revenue normalization.
+
+5. COMPETITIVE THREATS: AMD (MI300X), Intel (Gaudi 3), and dozens of AI chip
+   startups are attempting to capture share of the AI accelerator market. Google,
+   Amazon, and Microsoft are investing heavily in custom silicon.
+
+6. GROSS MARGIN SUSTAINABILITY: Our gross margins reached record levels in FY2024,
+   driven by favorable product mix (H100 data center GPUs). Any shift in product
+   mix, pricing pressure, or supply chain cost increases could compress margins.
+
+================================================================================
+PART II
+================================================================================
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND
+RESULTS OF OPERATIONS
+
+OVERVIEW
+
+Fiscal year 2024 was a transformative year for NVIDIA. Revenue increased 122%
+year over year to $60,922 million, driven by exceptional demand for our
+Hopper architecture data center products, particularly the H100 GPU, which
+has become the de facto standard for training large language models and
+generative AI applications.
+
+"We are at the beginning of a new computing era," said Jensen Huang, NVIDIA's
+CEO. "The next wave of AI — physical AI and robotics — is emerging, and NVIDIA
+is uniquely positioned to accelerate it."
+
+Management notes that demand for NVIDIA's AI infrastructure products significantly
+exceeds supply, and we are working closely with our supply chain partners to
+increase production capacity.
+
+REVENUE
+
+Total revenue for fiscal 2024 was $60,922 million, compared to $26,974 million
+for fiscal 2023, an increase of $33,948 million, or 122%.
+
+Data Center revenue was $47,532 million, an increase of $32,527 million, or 217%,
+from $15,005 million in fiscal 2023. The increase reflects exceptional demand
+for our Hopper GPU computing platform, which includes our H100 and H800 Tensor
+Core GPUs and networking products. Revenue from the United States was $26.2
+billion, while China and other restricted jurisdictions declined materially.
+
+Gaming revenue was $10,448 million, an increase of $1,379 million, or 15%,
+from $9,069 million in fiscal 2023. The increase reflects higher sell-through
+of our GeForce RTX 40 Series GPU products.
+
+GROSS PROFIT AND GROSS MARGIN
+
+Gross profit for fiscal 2024 was $44,301 million, or 72.7% of revenue,
+compared to $15,356 million, or 56.9% of revenue for fiscal 2023.
+
+The gross margin increase of 15.8 percentage points was primarily due to:
+- Higher Data Center revenue, which carries higher margins than Gaming
+- Favorable pricing on H100 products (ASPs significantly above H800/A100)
+- Operating leverage on fixed manufacturing costs
+- Reduced inventory reserves compared to fiscal 2023
+
+Management guidance: "We expect gross margins to be approximately 76.3% in
+the first quarter of fiscal 2025 (±50bps), reflecting continued strong
+Data Center product mix and pricing."
+
+OPERATING EXPENSES
+
+Research and development expenses: $8,675 million (FY2024) vs $7,339 million (FY2023)
+R&D as % of revenue: 14.2% (FY2024) vs 27.2% (FY2023) — note significant leverage
+Sales, general and administrative: $2,654 million (FY2024) vs $2,440 million (FY2023)
+Total operating expenses: $11,329 million (FY2024) vs $9,779 million (FY2023)
+
+OPERATING INCOME
+
+Operating income for fiscal 2024 was $32,972 million, compared to $4,224 million
+for fiscal 2023, an increase of 681%. Operating margin expanded from 15.7% to
+54.1% — exceptional operating leverage driven by revenue scale.
+
+INCOME TAX
+
+Income tax expense: $2,753 million
+Effective tax rate: 8.5% (below statutory rate due to stock-based compensation
+deductions and R&D tax credits)
+
+NET INCOME
+
+Net income for fiscal 2024 was $29,760 million ($11.93 per diluted share),
+compared to $4,368 million ($1.74 per diluted share) for fiscal 2023. This
+represents a 581% increase in net income.
+
+CASH AND LIQUIDITY
+
+Cash, cash equivalents and marketable securities: $25,984 million at January 28, 2024
+Free cash flow: $26,948 million (operating cash flow of $28,608 million less
+capex of $1,069 million — note: very asset-light model given fabless structure)
+
+CAPITAL RETURNS
+
+During fiscal 2024, NVIDIA repurchased $9.5 billion of common stock and paid
+$395 million in cash dividends. In August 2023, the Board authorized an
+additional $25 billion stock repurchase program through December 2024.
+
+FORWARD GUIDANCE (Q1 FY2025)
+
+Revenue: $24.0 billion (±2%) — note this represents 234% YoY growth vs Q1 FY2024
+Gross Margin: ~76.3% (GAAP)
+Operating Expenses: ~$3.5 billion (GAAP)
+
+Management commentary: "We expect another strong quarter driven by continued
+hyperscaler demand for H100 and the early ramp of our next-generation Blackwell
+architecture. We have $10+ billion in Blackwell orders already in backlog."
+
+ITEM 8. FINANCIAL STATEMENTS
+
+CONDENSED CONSOLIDATED STATEMENTS OF INCOME (USD millions):
+
+                                    FY2024          FY2023          FY2022
+Revenue:
+  Data Center                      $47,532         $15,005          $3,618
+  Gaming                           $10,448          $9,069         $12,462
+  Professional Visualization        $1,551          $1,544          $2,100
+  Automotive                        $1,091            $903            $566
+  OEM & Other                         $300            $453            $643
+  Total Revenue                    $60,922         $26,974         $19,389
+
+Cost of Revenue                    $16,621         $11,618         $8,539
+Gross Profit                       $44,301         $15,356         $10,850
+Gross Margin %                       72.7%           56.9%           55.9%
+
+Operating Expenses:
+  R&D                               $8,675          $7,339          $5,268
+  SG&A                              $2,654          $2,440          $2,166
+  Total OpEx                       $11,329          $9,779          $7,434
+
+Operating Income                   $32,972          $4,224          $3,416 (note: before
+  (before other items)                                                        special items)
+Operating Income (GAAP)            $32,972          $4,224          $3,416
+Operating Margin                     54.1%           15.7%           17.6%
+
+Income before taxes                $33,791          $4,711          $3,422
+Income tax expense                  $2,753             $344            $189
+Net Income                         $29,760          $4,368          $3,319
+EPS (diluted)                       $11.93           $1.74           $1.32
+
+BALANCE SHEET (as of January 28, 2024):
+Total assets: $65,728 million
+Cash & equivalents: $7,280 million
+Marketable securities: $18,704 million
+Total cash & investments: $25,984 million
+Property, plant & equipment (net): $3,820 million
+Goodwill & intangibles: $4,430 million
+
+Total liabilities: $22,975 million
+Long-term debt: $8,460 million
+Stockholders' equity: $42,978 million
+
+CASH FLOW (FY2024):
+Operating cash flow: $28,608 million
+Capital expenditures: $(1,069) million
+Free cash flow: $27,539 million
+
+Note: Capex as % of revenue = 1.8% — unusually low due to fabless model
+(TSMC manufactures all chips; NVIDIA designs and sells)
+
+================================================================================
+ITEM 9A. CONTROLS AND PROCEDURES
+================================================================================
+
+Management assessed the effectiveness of our internal control over financial
+reporting as of January 28, 2024, using the criteria established in the Internal
+Control — Integrated Framework issued by COSO. Based on this assessment,
+management concluded that our internal control over financial reporting was
+effective.
+
+================================================================================
+SELECTED FINANCIAL DATA — 5 YEAR SUMMARY
+================================================================================
+
+                    FY2024    FY2023    FY2022    FY2021    FY2020
+Revenue ($M):      60,922    26,974    19,389    16,675     10,918
+Gross Margin:       72.7%     56.9%     55.9%     62.3%      58.8%
+Operating Income:  32,972     4,224     3,416     4,532      2,846
+Net Income:        29,760     4,368     3,319     4,332      2,796
+R&D Spend:          8,675     7,339     5,268     3,924      2,829
+Data Center Rev:   47,532    15,005     3,618     6,696      3,080

@@ -1,0 +1,245 @@
+COMPANY: Meta Platforms, Inc.
+TICKER: META
+FORM TYPE: 10-K
+PERIOD: Fiscal Year 2024 (ended December 31, 2024)
+FILING DATE: January 29, 2025
+CIK: 0001326801
+
+================================================================================
+PART I
+================================================================================
+
+ITEM 1. BUSINESS
+
+Meta Platforms, Inc. (Nasdaq: META) builds technologies that help people
+connect, find communities and grow businesses. Our products enable people to
+connect and share with friends and family through mobile devices, personal
+computers, virtual and mixed reality headsets, and wearables.
+
+The Company operates in two segments:
+1. Family of Apps (FoA): Facebook, Instagram, WhatsApp, Messenger, Threads
+2. Reality Labs (RL): Augmented and virtual reality products and services
+
+Daily Active People (DAP): 3.27 billion (Q4 2024) vs 2.93 billion (Q4 2023) — +11.7%
+Monthly Active People (MAP): 3.29 billion across Family of Apps
+
+CEO Mark Zuckerberg: "2024 was a year that demonstrated that our efficiency
+investments and our AI investments are both paying off. We're now the leading
+AI company in the world in terms of real-world usage."
+
+ITEM 1A. RISK FACTORS
+
+1. REALITY LABS LOSSES — NO MONETIZATION TIMELINE: Reality Labs has lost
+   $58.1 billion cumulatively since 2020. In FY2024, Reality Labs operating
+   loss was $17,744 million. Management has provided no specific timeline for
+   Reality Labs to reach profitability. CEO Zuckerberg stated the investment
+   "will likely take many years" to pay off. This open-ended commitment
+   to an unproven market represents a significant capital allocation risk.
+
+2. CAPEX EXPLOSION DESPITE "EFFICIENCY" NARRATIVE: Capital expenditures surged
+   to $37,729 million in FY2024 (vs $28,101 million in FY2023, +34%). The
+   Company has guided $60-65 billion in capex for FY2025 — a further 60%+
+   increase. This is primarily for AI infrastructure (data centers, servers,
+   networking). Management frames this as investment; critics question ROI
+   timeline and whether AI ad optimization alone justifies this scale.
+
+3. REGULATORY RISK — GLOBAL: EU DSA/DMA enforcement. FTC privacy lawsuit
+   (2012 consent decree violations) seeking to potentially break up the company.
+   US Congress scrutiny on youth safety (Instagram/Facebook teen mental health).
+   Multiple antitrust investigations across jurisdictions. Potential forced
+   divestiture of Instagram or WhatsApp remains a tail risk.
+
+4. ADVERTISER CONCENTRATION: Substantially all revenue (~97%) comes from
+   advertising. The advertising market is cyclical and can decline rapidly
+   in economic downturns. Top 100 advertisers likely represent >30% of revenue.
+
+5. AI COMPETITION: Google, Amazon, and Microsoft are all investing heavily
+   in AI infrastructure and AI-powered advertising tools. Google's AI search
+   could reduce search-to-social advertising referral traffic. TikTok's
+   algorithm-driven engagement could continue to capture user attention share.
+
+6. CHINA / GEOPOLITICAL RISK TO ADVERTISERS: Many of Meta's large advertisers
+   are Chinese companies (Temu, Shein, etc.) advertising to US/EU consumers.
+   Changes to de minimis import rules or tariffs could materially reduce
+   this advertiser spend.
+
+================================================================================
+PART II
+================================================================================
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+OVERVIEW
+
+Fiscal year 2024 represented a dramatic financial turnaround for Meta. Following
+the "Year of Efficiency" (2023) in which Meta cut over 21,000 jobs, the Company
+in 2024 delivered:
+- Revenue growth of 22% to $164,501 million
+- Net income of $62,356 million (a 59% increase)
+- EPS of $23.86 (vs $14.87 in FY2023)
+
+However, 2024 also featured:
+- Capital expenditures of $37,729 million — up 34% from already-elevated 2023 levels
+- Reality Labs operating losses of $17,744 million — near record
+- FY2025 capex guidance of $60-65 billion — a 60%+ increase from FY2024
+
+CEO Zuckerberg: "Meta AI now has nearly 600 million monthly active users,
+making it the most used AI assistant in the world. Our AI-powered advertising
+tools are delivering measurable ROI improvements for advertisers."
+
+"We're investing aggressively in AI infrastructure because we believe the
+compute required for AI models will grow dramatically, and those who have
+built sufficient capacity will have a decisive advantage."
+
+REVENUE ANALYSIS
+
+Total revenue: $164,501 million (FY2024) vs $134,902 million (FY2023) +21.9%
+
+Family of Apps revenue breakdown:
+  Advertising revenue: $160,644 million (FY2024) vs $131,948 million (FY2023) +21.7%
+  Other revenue (payments, hardware): $1,560 million (FY2024) vs $1,060 million (FY2023)
+
+Reality Labs revenue: $2,147 million (FY2024) vs $1,896 million (FY2023) +13.2%
+(Note: RL revenue = Quest headset hardware sales primarily)
+
+Ad revenue drivers:
+  - Ad impressions grew 11% YoY in Q4 2024
+  - Average price per ad increased 14% YoY in Q4 2024
+  - Reels monetization continued to ramp (now "more than fully monetizing" vs non-Reels)
+  - AI-optimized ad delivery improving advertiser ROI and willingness to spend
+
+Average Revenue Per User (ARPU):
+  Worldwide: $50.10 (FY2024) vs $41.09 (FY2023) +21.9%
+  US & Canada: $244.96 (FY2024) vs $198.21 (FY2023) +23.1%
+  Europe: $76.99 (FY2024) vs $58.46 (FY2023) +31.7%
+  Asia-Pacific: $22.11 (FY2024) vs $19.26 (FY2023) +14.8%
+  Rest of World: $10.19 (FY2024) vs $7.37 (FY2023) +38.3%
+
+GROSS PROFIT
+
+Gross profit: $130,573 million (FY2024) vs $108,181 million (FY2023)
+Gross margin: 79.4% (FY2024) vs 80.2% (FY2023) — slight compression
+Note: Gross margin decline despite revenue growth reflects higher infrastructure
+costs (data center depreciation, energy) embedded in cost of revenue.
+
+OPERATING EXPENSES
+
+Research and development: $47,274 million (FY2024) vs $38,483 million (FY2023) +22.8%
+Sales and marketing: $11,210 million (FY2024) vs $12,301 million (FY2023) -8.9%
+General and administrative: $9,129 million (FY2024) vs $11,408 million (FY2023) -20.0%
+Total operating expenses: $67,613 million (FY2024) vs $62,192 million (FY2023) +8.7%
+
+Note: Despite efficiency narrative, R&D +22.8% — primarily headcount for AI.
+S&M and G&A benefiting from prior year efficiency actions (layoffs).
+
+SEGMENT RESULTS
+
+Family of Apps:
+  Revenue: $162,204 million (FY2024) vs $133,006 million (FY2023) +21.9%
+  Operating income: $79,959 million (FY2024) vs $62,871 million (FY2023) +27.2%
+  Operating margin: 49.3% (FY2024) vs 47.3% (FY2023) — strong expansion
+
+Reality Labs:
+  Revenue: $2,147 million (FY2024) vs $1,896 million (FY2023) +13.2%
+  Operating loss: $(17,744) million (FY2024) vs $(16,117) million (FY2023) — LOSS WIDENING
+  Operating margin: -826% — deeply loss-making with no near-term path to profitability
+
+TOTAL OPERATING INCOME: $62,346 million (FY2024) vs $46,754 million (FY2023)
+Operating margin: 37.9% (FY2024) vs 34.7% (FY2023)
+
+NET INCOME
+  FY2024: $62,356 million ($23.86 per diluted share)
+  FY2023: $39,098 million ($14.87 per diluted share)
+  Change: +$23,258 million (+59.5%)
+
+CAPITAL EXPENDITURES AND AI INVESTMENT
+
+Capital expenditures: $37,729 million (FY2024) vs $28,101 million (FY2023) +34.2%
+Depreciation and amortization: $11,541 million (FY2024)
+
+Capex as % of revenue: 22.9% (FY2024) vs 20.8% (FY2023) — rising
+
+FY2025 CAPEX GUIDANCE: $60-65 billion
+This compares to:
+  FY2024: $37.7B
+  FY2023: $28.1B
+  FY2022: $31.4B
+The projected increase of ~$25B represents a 60-70% single-year jump.
+
+CFO Susan Li on capex: "This level of investment reflects our confidence in the
+long-term opportunity in AI and our commitment to having sufficient compute
+capacity to power our AI roadmap. We believe this infrastructure will be a
+durable competitive advantage."
+
+BALANCE SHEET (as of December 31, 2024)
+Cash and cash equivalents: $14,758 million
+Marketable securities: $48,365 million
+Total cash & investments: $63,123 million
+
+Long-term debt: $28,825 million (issued in 2024 to partially fund capex)
+Net cash: ~$34 billion
+
+CASH FLOW
+Operating cash flow: $91,656 million (FY2024) vs $71,113 million (FY2023) +28.9%
+Capital expenditures: $(37,729) million (FY2024) vs $(28,101) million (FY2023)
+Free cash flow: $52,101 million (FY2024) vs $43,012 million (FY2023) — but
+  FY2025 FCF will be severely impacted by $60-65B capex guidance
+
+Share buybacks: $20.0 billion (FY2024)
+Dividends initiated: $0.50/share per quarter (initiated Q1 2024)
+
+FORWARD GUIDANCE (Q1 FY2025)
+Revenue: $39.5 - $41.8 billion (vs $36.46B in Q1 2024, +8-15% YoY)
+Total expenses: $114-119 billion (FY2025 full year)
+Capex: $60-65 billion (FY2025 full year) — 60% increase from FY2024
+
+ITEM 8. FINANCIAL STATEMENTS
+
+CONSOLIDATED STATEMENTS OF INCOME (USD millions):
+
+                                    FY2024          FY2023          FY2022
+Revenue:
+  Family of Apps                  $162,204        $133,006        $113,642
+  Reality Labs                      $2,147          $1,896          $2,159
+  Total Revenue                   $164,501        $134,902        $116,609 (*)
+
+(*) FY2022 was the "Metaverse pivot" year — revenue declined from $117.9B in FY2021
+
+Cost of Revenue                    $33,928         $26,721         $22,649
+Gross Profit                      $130,573        $108,181         $93,960
+Gross Margin                         79.4%           80.2%           80.6% ← slowly compressing
+
+Operating Expenses:
+  R&D                              $47,274         $38,483         $35,338
+  Sales & Marketing                $11,210         $12,301         $15,262
+  G&A                               $9,129         $11,408          $11,816
+  Total OpEx                       $67,613         $62,192         $62,416
+
+Operating Income                   $62,960         $46,754         $28,944 (*)
+(*) Before impairment charges. GAAP operating income: $62,346M (FY2024)
+
+Operating Margin                     37.9% (*)      34.7%           24.8%
+
+Net Income                         $62,356         $39,098         $23,200
+EPS (diluted)                       $23.86          $14.87           $8.59
+
+REALITY LABS — CUMULATIVE LOSSES (2020-2024)
+  2020: $(6,623) million
+  2021: $(10,193) million
+  2022: $(13,717) million
+  2023: $(16,117) million
+  2024: $(17,744) million
+  CUMULATIVE: $(64,394) million in 5 years
+
+NARRATIVE vs NUMBERS: KEY TENSION
+Management narrative: "Year of Efficiency" — Meta became leaner and more focused
+Actual data: Total headcount grew from 67,317 (end 2023) to 74,067 (end 2024) +10%
+             Capex grew 34% in FY2024 and guided to grow 60%+ in FY2025
+             R&D spending grew 23% in FY2024
+             Reality Labs losses near record and growing
+             Net debt increased (new bond issuance)
+
+The "efficiency era" narrative appears to have ended — Meta is now in aggressive
+investment mode, with the efficiency benefits from 2023 layoffs being fully
+reinvested in AI and Metaverse infrastructure.
+================================================================================
