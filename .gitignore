@@ -1,3 +1,6 @@
+# Claude Code project files
+.claude/
+
 # Environment — NEVER commit real keys
 .env
 *.env.local
